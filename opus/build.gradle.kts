@@ -3,6 +3,7 @@ plugins {
 }
 
 android {
+    ndkVersion = "30.0.16248370"
     namespace = "com.project.lol.opus"
     compileSdk = 37
 

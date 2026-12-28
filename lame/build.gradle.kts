@@ -3,6 +3,7 @@ plugins {
 }
 
 android {
+    ndkVersion = "30.0.16248370"
     namespace = "net.qiujuer.lame"
     compileSdk = 37
 
